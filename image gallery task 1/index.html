@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>My Image Gallery</h1>
+        <p>Explore beautiful images from different categories</p>
+    </header>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filters">
+
+        <button class="filter-btn active" data-category="all">
+            All <span class="count">60</span>
+        </button>
+
+        <button class="filter-btn" data-category="nature">
+            🌿 Nature <span class="count">20</span>
+        </button>
+
+        <button class="filter-btn" data-category="animals">
+            🐾 Animals <span class="count">20</span>
+        </button>
+
+        <button class="filter-btn" data-category="city">
+            🏙️ City <span class="count">20</span>
+        </button>
+
+    </div>
+
+    <!-- IMAGE GALLERY -->
+    <main class="gallery" id="gallery"></main>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close" id="close" aria-label="Close">
+            &times;
+        </button>
+
+        <button class="prev" id="prev" aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <div class="preview-container">
+            <img id="lightbox-img" src="" alt="Image Preview">
+            <p id="image-counter"></p>
+        </div>
+
+        <button class="next" id="next" aria-label="Next image">
+            &#10095;
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
